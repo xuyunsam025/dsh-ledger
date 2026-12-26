@@ -1197,6 +1197,6 @@ test('ledger entry, quick entry, four pages, theme, edit/delete, categories, bac
 
   assert.deepEqual(externalRequests, [], 'no request during the ledger journey leaves the local DSH origin')
   assert.deepEqual(pageErrors, [], 'no uncaught page errors')
-  assert.equal(consoleErrors.filter(line => /slot entry crashed|dsh-ledger|@local\/dsh-ledger|ReferenceError|TypeError/.test(line)).length, 0,
+  assert.equal(consoleErrors.filter(line => /slot entry crashed|dsh-ledger|@shediaoguodaxia\/dsh-ledger|ReferenceError|TypeError/.test(line)).length, 0,
     `no ledger-related console errors: ${consoleErrors.join('\n')}`)
 })

@@ -46,16 +46,16 @@ function waitForExit(child, timeoutMs) {
 
 async function createProfile() {
   const profileDir = path.join(tempHome, 'profiles', profileName)
-  await fs.mkdir(path.join(profileDir, 'node_modules', '@local'), { recursive: true })
+  await fs.mkdir(path.join(profileDir, 'node_modules', '@shediaoguodaxia'), { recursive: true })
   const manifest = {
     name: `dsh-profile-${profileName}`,
     private: true,
     dependencies: {
-      '@local/dsh-ledger': `link:${ledgerDir.replaceAll('\\', '/')}`,
+      '@shediaoguodaxia/dsh-ledger': `link:${ledgerDir.replaceAll('\\', '/')}`,
     },
     dsh: {
       profile: {
-        bundles: ['@deepseek-ai/dsh-base', '@deepseek-ai/dsh-web-app', '@local/dsh-ledger'],
+        bundles: ['@deepseek-ai/dsh-base', '@deepseek-ai/dsh-web-app', '@shediaoguodaxia/dsh-ledger'],
       },
     },
   }
@@ -67,7 +67,7 @@ async function createProfile() {
   )
   await fs.symlink(
     ledgerDir,
-    path.join(profileDir, 'node_modules', '@local', 'dsh-ledger'),
+    path.join(profileDir, 'node_modules', '@shediaoguodaxia', 'dsh-ledger'),
     process.platform === 'win32' ? 'junction' : 'dir',
   )
 }

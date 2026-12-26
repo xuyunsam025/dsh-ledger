@@ -86,7 +86,7 @@ test('账本、分类与覆盖前快照在真实 DSH 进程重启后仍然完整
   assert.deepEqual(externalRequests, [], 'no request while reopening the ledger leaves the local DSH origin')
   assert.deepEqual(pageErrors, [], 'no uncaught page errors after restart')
   assert.equal(
-    consoleErrors.filter(line => /slot entry crashed|dsh-ledger|@local\/dsh-ledger|ReferenceError|TypeError/.test(line)).length,
+    consoleErrors.filter(line => /slot entry crashed|dsh-ledger|@shediaoguodaxia\/dsh-ledger|ReferenceError|TypeError/.test(line)).length,
     0,
     `no ledger-related console errors after restart: ${consoleErrors.join('\n')}`,
   )

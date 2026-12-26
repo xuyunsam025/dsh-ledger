@@ -2,6 +2,22 @@
 
 一本只存在本机、只给自己用的手账式记账本。它是一个 DSH bundle，带有 Host 领域服务与 Web Client 页面。
 
+## 安装
+
+将插件安装到 DSH 的 profile（下面以 `web` 为例），然后重启 DSH：
+
+```sh
+dsh plugin --profile web add @shediaoguodaxia/dsh-ledger@0.1.0
+```
+
+也可以直接从 GitHub 源码安装：
+
+```sh
+dsh plugin --profile web add github:xuyunsam025/dsh-ledger
+```
+
+插件是纯 JavaScript、没有构建步骤，要求 DSH 满足 `engines.dsh: ^0.3.0-rc.4`。
+
 ## 使用
 
 在 DSH 左侧栏选择 **账本**，主区域会切到独立页面（不占用对话，也未嵌入 iframe）。首页顶部是常驻的「记一笔」表单，下方立刻显示本月支出概要与最近几笔账目；明细页可按月回看、按天倒序分组并按分类筛选；统计页按月展示独立的支出/收入合计、分类占比、分类排行与每日趋势；设置页管理分类、导出 CSV 与完整备份、预览后覆盖恢复并查看覆盖前快照。不展示示例账目，也没有登录、广告或引导页。

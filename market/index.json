@@ -5,8 +5,8 @@
   "metadata": {},
   "plugins": [
     {
-      "name": "@local/dsh-ledger",
-      "title": "@local/dsh-ledger",
+      "name": "@shediaoguodaxia/dsh-ledger",
+      "title": "@shediaoguodaxia/dsh-ledger",
       "description": "一本只存在本机的手账式记账本，作为 DSH 插件挂入主区域与左侧栏。",
       "icon": "../icon.svg",
       "author": "xuyunsam025",
@@ -19,11 +19,9 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1798294224,
+          "publishTimestamp": 1798295409,
           "source": {
-            "type": "git",
-            "url": "https://github.com/xuyunsam025/dsh-ledger",
-            "commit": "6ad24155c0caea06843c94ca65134ee410abf129"
+            "type": "npm"
           },
           "engines": {
             "dsh": "^0.3.0-rc.4"

@@ -1,7 +1,7 @@
 /* global window */
 // Browser half. DSH serves this as a lazy module factory, not as a page entry.
 window.__ModuleLoader__.load({
-  id: '@local/dsh-ledger',
+  id: '@shediaoguodaxia/dsh-ledger',
   factory(require) {
     const React = require('react')
     const h = React.createElement
