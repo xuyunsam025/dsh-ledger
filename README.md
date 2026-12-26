@@ -7,7 +7,7 @@
 将插件安装到 DSH 的 profile（下面以 `web` 为例），然后重启 DSH：
 
 ```sh
-dsh plugin --profile web add @shediaoguodaxia/dsh-ledger@0.1.0
+dsh plugin --profile web add @shediaoguodaxia/dsh-ledger@0.1.1
 ```
 
 也可以直接从 GitHub 源码安装：

@@ -1,6 +1,6 @@
 {
   "name": "@shediaoguodaxia/dsh-ledger",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "license": "MIT",
   "description": "一本只存在本机的手账式记账本，作为 DSH 插件挂入主区域与左侧栏。",
