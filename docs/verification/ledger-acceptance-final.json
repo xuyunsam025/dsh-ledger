@@ -1,0 +1,417 @@
+{
+  "capturedAt": "2026-12-26T13:26:00.159Z",
+  "ledger": {
+    "ok": true,
+    "entries": [
+      {
+        "id": "f0ef9c08-fe34-4462-aea1-28d385240df4",
+        "type": "expense",
+        "amountCents": 300,
+        "categoryId": "expense-00",
+        "occurredAt": "2026-12-26T21:25",
+        "note": "清空后临时记的"
+      },
+      {
+        "id": "e6107dd3-52c6-42a9-92b4-8a81772824a1",
+        "type": "expense",
+        "amountCents": 3000,
+        "categoryId": "expense-00",
+        "occurredAt": "2026-12-25T09:00",
+        "note": "统计数据 30"
+      },
+      {
+        "id": "52219cdf-1931-4b77-9587-24ffa3b85948",
+        "type": "expense",
+        "amountCents": 2000,
+        "categoryId": "expense-09",
+        "occurredAt": "2026-12-24T09:00",
+        "note": "统计数据 20"
+      },
+      {
+        "id": "4680e2fa-5c21-42a8-bcc2-cf64e327aa8b",
+        "type": "income",
+        "amountCents": 10000,
+        "categoryId": "income-00",
+        "occurredAt": "2026-12-26T21:25",
+        "note": ""
+      },
+      {
+        "id": "792935b3-a5ef-458e-9915-4b3dad3b13a9",
+        "type": "income",
+        "amountCents": 20000,
+        "categoryId": "income-01",
+        "occurredAt": "2026-11-15T10:00",
+        "note": "统计数据 200"
+      },
+      {
+        "id": "a05419f3-4ba0-4580-8897-58bb1c62c21d",
+        "type": "expense",
+        "amountCents": 123,
+        "categoryId": "expense-00",
+        "occurredAt": "2026-12-26T21:25",
+        "note": ""
+      },
+      {
+        "id": "4627f96d-a0c9-41dc-aef7-0b72299c2554",
+        "type": "expense",
+        "amountCents": 234,
+        "categoryId": "expense-00",
+        "occurredAt": "2026-12-26T21:25",
+        "note": ""
+      },
+      {
+        "id": "6c2416de-0644-41bc-80d9-612af8fec55a",
+        "type": "expense",
+        "amountCents": 345,
+        "categoryId": "expense-00",
+        "occurredAt": "2026-12-26T21:25",
+        "note": ""
+      },
+      {
+        "id": "2bfc94fc-c04d-42e4-a041-c226092254bf",
+        "type": "expense",
+        "amountCents": 456,
+        "categoryId": "expense-00",
+        "occurredAt": "2026-12-26T21:25",
+        "note": ""
+      },
+      {
+        "id": "c3c64927-886f-4265-a6f1-5de8d1b68005",
+        "type": "expense",
+        "amountCents": 567,
+        "categoryId": "expense-00",
+        "occurredAt": "2026-12-26T21:26",
+        "note": ""
+      }
+    ],
+    "categories": [
+      {
+        "id": "expense-00",
+        "type": "expense",
+        "name": "餐饮",
+        "icon": "bowl",
+        "color": "#b97453",
+        "system": false
+      },
+      {
+        "id": "expense-02",
+        "type": "expense",
+        "name": "购物",
+        "icon": "bag",
+        "color": "#ae786e",
+        "system": false
+      },
+      {
+        "id": "expense-03",
+        "type": "expense",
+        "name": "日用",
+        "icon": "soap",
+        "color": "#7d9273",
+        "system": false
+      },
+      {
+        "id": "expense-04",
+        "type": "expense",
+        "name": "居住",
+        "icon": "home",
+        "color": "#94806e",
+        "system": false
+      },
+      {
+        "id": "expense-05",
+        "type": "expense",
+        "name": "娱乐",
+        "icon": "play",
+        "color": "#a17d97",
+        "system": false
+      },
+      {
+        "id": "expense-06",
+        "type": "expense",
+        "name": "医疗",
+        "icon": "cross",
+        "color": "#bb736f",
+        "system": false
+      },
+      {
+        "id": "expense-07",
+        "type": "expense",
+        "name": "学习",
+        "icon": "book",
+        "color": "#69858e",
+        "system": false
+      },
+      {
+        "id": "expense-08",
+        "type": "expense",
+        "name": "人情",
+        "icon": "gift",
+        "color": "#b67e65",
+        "system": false
+      },
+      {
+        "id": "expense-09",
+        "type": "expense",
+        "name": "其他",
+        "icon": "more",
+        "color": "#8c8378",
+        "system": true
+      },
+      {
+        "id": "income-00",
+        "type": "income",
+        "name": "工资",
+        "icon": "briefcase",
+        "color": "#728c72",
+        "system": false
+      },
+      {
+        "id": "income-01",
+        "type": "income",
+        "name": "奖金",
+        "icon": "star",
+        "color": "#aa8a5d",
+        "system": false
+      },
+      {
+        "id": "income-02",
+        "type": "income",
+        "name": "兼职",
+        "icon": "pen",
+        "color": "#748a9b",
+        "system": false
+      },
+      {
+        "id": "income-03",
+        "type": "income",
+        "name": "红包",
+        "icon": "gift",
+        "color": "#b57565",
+        "system": false
+      },
+      {
+        "id": "income-04",
+        "type": "income",
+        "name": "理财",
+        "icon": "leaf",
+        "color": "#778c73",
+        "system": false
+      },
+      {
+        "id": "income-05",
+        "type": "income",
+        "name": "其他",
+        "icon": "more",
+        "color": "#8c8378",
+        "system": true
+      }
+    ]
+  },
+  "snapshot": {
+    "savedAt": "2026-12-26T13:25:47.877Z",
+    "entryCount": 5,
+    "expenseCount": 4,
+    "incomeCount": 1,
+    "expenseCents": 4095,
+    "incomeCents": 10000,
+    "categories": {
+      "expense": [
+        {
+          "id": "expense-00",
+          "type": "expense",
+          "name": "餐饮",
+          "icon": "bowl",
+          "color": "#b97453",
+          "system": false
+        },
+        {
+          "id": "expense-01",
+          "type": "expense",
+          "name": "出行",
+          "icon": "star",
+          "color": "#a17d97",
+          "system": false
+        },
+        {
+          "id": "expense-02",
+          "type": "expense",
+          "name": "购物",
+          "icon": "bag",
+          "color": "#ae786e",
+          "system": false
+        },
+        {
+          "id": "expense-03",
+          "type": "expense",
+          "name": "日用",
+          "icon": "soap",
+          "color": "#7d9273",
+          "system": false
+        },
+        {
+          "id": "expense-04",
+          "type": "expense",
+          "name": "居住",
+          "icon": "home",
+          "color": "#94806e",
+          "system": false
+        },
+        {
+          "id": "expense-05",
+          "type": "expense",
+          "name": "娱乐",
+          "icon": "play",
+          "color": "#a17d97",
+          "system": false
+        },
+        {
+          "id": "expense-06",
+          "type": "expense",
+          "name": "医疗",
+          "icon": "cross",
+          "color": "#bb736f",
+          "system": false
+        },
+        {
+          "id": "expense-07",
+          "type": "expense",
+          "name": "学习",
+          "icon": "book",
+          "color": "#69858e",
+          "system": false
+        },
+        {
+          "id": "expense-08",
+          "type": "expense",
+          "name": "人情",
+          "icon": "gift",
+          "color": "#b67e65",
+          "system": false
+        },
+        {
+          "id": "expense-09",
+          "type": "expense",
+          "name": "其他",
+          "icon": "more",
+          "color": "#8c8378",
+          "system": true
+        }
+      ],
+      "income": [
+        {
+          "id": "income-00",
+          "type": "income",
+          "name": "工资",
+          "icon": "briefcase",
+          "color": "#728c72",
+          "system": false
+        },
+        {
+          "id": "income-01",
+          "type": "income",
+          "name": "奖金",
+          "icon": "star",
+          "color": "#aa8a5d",
+          "system": false
+        },
+        {
+          "id": "income-02",
+          "type": "income",
+          "name": "兼职",
+          "icon": "pen",
+          "color": "#748a9b",
+          "system": false
+        },
+        {
+          "id": "income-03",
+          "type": "income",
+          "name": "红包",
+          "icon": "gift",
+          "color": "#b57565",
+          "system": false
+        },
+        {
+          "id": "income-04",
+          "type": "income",
+          "name": "理财",
+          "icon": "leaf",
+          "color": "#778c73",
+          "system": false
+        },
+        {
+          "id": "income-05",
+          "type": "income",
+          "name": "其他",
+          "icon": "more",
+          "color": "#8c8378",
+          "system": true
+        },
+        {
+          "id": "cat-f23d49c2-a3ef-47e9-8d99-8ac539546cf9",
+          "type": "income",
+          "name": "咖啡",
+          "icon": "star",
+          "color": "#b97453",
+          "system": false
+        }
+      ]
+    },
+    "entries": [
+      {
+        "id": "b7f89996-9d50-4364-9cba-4a9f91a7c3ed",
+        "type": "expense",
+        "amountCents": 725,
+        "categoryId": "expense-00",
+        "occurredAt": "2026-12-26T21:25",
+        "note": "",
+        "categoryName": "餐饮",
+        "categoryIcon": "bowl",
+        "categoryColor": "#b97453"
+      },
+      {
+        "id": "86b61bc6-88c8-47a4-b375-b0be95df3570",
+        "type": "expense",
+        "amountCents": 2000,
+        "categoryId": "expense-09",
+        "occurredAt": "2026-12-26T21:25",
+        "note": "",
+        "categoryName": "其他",
+        "categoryIcon": "more",
+        "categoryColor": "#8c8378"
+      },
+      {
+        "id": "5a1f6ddc-04b5-43a9-98eb-86f4d2f89668",
+        "type": "income",
+        "amountCents": 10000,
+        "categoryId": "income-00",
+        "occurredAt": "2026-12-26T21:25",
+        "note": "",
+        "categoryName": "工资",
+        "categoryIcon": "briefcase",
+        "categoryColor": "#728c72"
+      },
+      {
+        "id": "1c2eb663-8d61-4401-835c-4c6f32a41688",
+        "type": "expense",
+        "amountCents": 120,
+        "categoryId": "expense-00",
+        "occurredAt": "2026-12-26T21:25",
+        "note": "奶茶, \"半糖\"",
+        "categoryName": "餐饮",
+        "categoryIcon": "bowl",
+        "categoryColor": "#b97453"
+      },
+      {
+        "id": "04fa9b23-540d-4320-9dd1-1402977a24f1",
+        "type": "expense",
+        "amountCents": 1250,
+        "categoryId": "expense-01",
+        "occurredAt": "2026-12-26T21:25",
+        "note": "",
+        "categoryName": "出行",
+        "categoryIcon": "star",
+        "categoryColor": "#a17d97"
+      }
+    ]
+  }
+}

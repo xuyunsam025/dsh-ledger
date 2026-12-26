@@ -1,0 +1,14 @@
+{
+  "measuredAt": "2026-12-26T13:26:00.127Z",
+  "method": "Real headless Chromium through Playwright with a simulated conservative human cadence: click the amount field, type digits at 90 ms/character, pause 350 ms, choose 餐饮, pause 350 ms, press 记一笔, then wait for HTTP 201 and the visible saved confirmation. The pauses are synthetic, not a human stopwatch study; elapsed time includes browser UI events and the Host round-trip.",
+  "samplesMs": [
+    1278,
+    1284,
+    1317,
+    1282,
+    1253
+  ],
+  "medianMs": 1282,
+  "thresholdMs": 5000,
+  "passed": true
+}

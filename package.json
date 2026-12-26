@@ -1,0 +1,50 @@
+{
+  "name": "@local/dsh-ledger",
+  "version": "0.1.0",
+  "private": true,
+  "description": "一本只存在本机的手账式记账本，作为 DSH 插件挂入主区域与左侧栏。",
+  "type": "module",
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./domain": "./domain.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "domain.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test --test-isolation=none tests/*.test.mjs",
+    "test:domain": "node --test --test-isolation=none tests/ledger-domain.test.mjs tests/ledger-entry.test.mjs tests/ledger-list.test.mjs tests/ledger-edit.test.mjs tests/ledger-category.test.mjs tests/ledger-backup.test.mjs tests/ledger-stats.test.mjs",
+    "test:ui": "node --test --test-isolation=none tests/ui.spec.mjs",
+    "test:acceptance": "node scripts/acceptance.mjs",
+    "check": "node --check index.js && node --check domain.js && node --check client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}

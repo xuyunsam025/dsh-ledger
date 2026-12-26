@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <title>Ledger notebook</title>
+  <path d="M10.5 5.75h14.75A2.75 2.75 0 0 1 28 8.5v17.25a2.5 2.5 0 0 1-2.5 2.5H11.25a2.75 2.75 0 0 1-2.75-2.75V8.25a2.5 2.5 0 0 1 2-2.5Z" fill="#c18a6b"/>
+  <path d="M10.25 7.25c0-.85.67-1.5 1.5-1.5H12c.42 0 .75.33.75.75v19.75a.75.75 0 0 1-.75.75h-.25a1.5 1.5 0 0 1-1.5-1.5V7.25Z" fill="#f8ebd7"/>
+  <path d="M15.25 12.75h8.25M15.25 17.25h6M20.5 19.24c2.16.17 3.8 1.87 3.6 3.69-.15 1.66-1.92 2.48-3.65 1.46l-.68 3.1" stroke="#5d4235" stroke-width="1.65" stroke-linecap="round"/>
+  <path d="M17.08 11.48h4.58" stroke="#c18a6b" stroke-width="1.65" stroke-linecap="round"/>
+</svg>
